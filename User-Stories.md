@@ -2,14 +2,14 @@
 
 WIP
 
-## 2: As a < type of user >, I want < some goal > so that < some reason >.
+## 2: As a ..., I want ... so that ....
 
 WIP
 
-## 3: As a < type of user >, I want < some goal > so that < some reason >.
+## 3: As a ..., I want ... so that ....
 
 WIP
 
-## 4: As a < type of user >, I want < some goal > so that < some reason >.
+## 4: As a ..., I want ... so that ....
 
 WIP
