@@ -1,12 +1,12 @@
 ## 1: As a Player I want to place my fleet so that I can play
 
-"Each plaayer positions their fleet on their own grid"
+"Each player positions their fleet on their own grid"
 
 ## 2: As a Player I want a grid of what is known of my opponent's fleet so that I can identify them
 
 "The other grid shows what is known so far about the opponent's fleet."
 
-## 3: As a Player I want to take turns so that my openent can play
+## 3: As a Player I want to take turns so that my opponent can play
 
 "The players take turns to shoot at their opponent's fleet by telling them the coordinates they are attacking"
 
