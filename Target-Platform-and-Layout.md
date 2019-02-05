@@ -1,1 +1,2 @@
 -- WIP
+We are targeting, in terms of software and hardware, common laptop / desktop screens running common desktop operating systems via the popular web browsers.The input methods we expect to support are Keyboard and Mouse. We will be targeting users familiar with computers that feel comfortable using web applications.
