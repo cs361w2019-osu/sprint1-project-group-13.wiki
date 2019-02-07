@@ -18,8 +18,3 @@
 
 ![ashleydesign3](https://user-images.githubusercontent.com/43731021/52323835-8e8c4700-2993-11e9-9e73-28757f4865ff.jpg)
 
-![Milo Chase Design 1](https://drive.google.com/file/d/1wmmPvdzSBlUeZ-jaFYlbKK4WDZe--zU3/view)
-
-![[Milo Chase Design 2](https://drive.google.com/file/d/1Mmi1ARrvpcdlzi8TY7FZI8y204-o55Hr/view)
-
-![[Milo Chase Design 3](https://drive.google.com/file/d/1yKlowlBrrlAPv9jHOFumStKL7Y5qru7-/view)
