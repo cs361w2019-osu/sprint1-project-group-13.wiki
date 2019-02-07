@@ -18,3 +18,9 @@
 
 ![ashleydesign3](https://user-images.githubusercontent.com/43731021/52323835-8e8c4700-2993-11e9-9e73-28757f4865ff.jpg)
 
+![image](https://user-images.githubusercontent.com/32425113/52433646-64857280-2ac2-11e9-8511-e1301baa4396.png)
+
+![image](https://user-images.githubusercontent.com/32425113/52433652-68b19000-2ac2-11e9-9158-6e3a076bbff7.png)
+
+![image](https://user-images.githubusercontent.com/32425113/52433658-6c451700-2ac2-11e9-8514-c550c62b63ff.png)
+ 
