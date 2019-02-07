@@ -28,8 +28,16 @@
 
 #### Robert's Ideas
 
-![](https://cs361-static.now.sh/IMG_0370.jpeg)
-![](https://cs361-static.now.sh/IMG_0381.jpeg)
-![](https://cs361-static.now.sh/IMG_0382.jpeg)
+Game is styled like the physical game.
+
+![physical](https://cs361-static.now.sh/IMG_0370.jpeg)
+
+Guided game. What a click will do is always explained at the bottom.
+
+![guided](https://cs361-static.now.sh/IMG_0381.jpeg)
+
+MUD-like console. As boring as possible.
+
+![rpg](https://cs361-static.now.sh/IMG_0382.jpeg)
 
 
