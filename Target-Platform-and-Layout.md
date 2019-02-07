@@ -25,3 +25,11 @@
 * Milo Chase Design 3.
 ![Milo Chase Design 3](https://user-images.githubusercontent.com/32425113/52433658-6c451700-2ac2-11e9-8514-c550c62b63ff.png)
  
+
+#### Robert's Ideas
+
+![](https://cs361-static.now.sh/IMG_0370.jpeg)
+![](https://cs361-static.now.sh/IMG_0381.jpeg)
+![](https://cs361-static.now.sh/IMG_0382.jpeg)
+
+
