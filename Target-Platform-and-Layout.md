@@ -6,7 +6,7 @@
 
 ## Design Vote
 
-- Ashley's 1st: Clean and colored
+- Ashley's 1st: Clean and colored, key
 - Milo's 3rd: Small player board parallel with ship selector
 - Robert's 2nd: Press R to rotate, ships place ASAP with helper text
 
