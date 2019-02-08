@@ -12,17 +12,17 @@
 
 ## Final Design
 
-Start of game requires you to place ships.
+Blank: Start of game requires you to place ships.
 
-![start](https://cs361-static.now.sh/IMG_0384.jpeg)
+![blank](https://cs361-static.now.sh/IMG_0384.jpeg)
 
-Middle of game.
+Regular: Middle of game.
 
-![middle](https://cs361-static.now.sh/IMG_0385.jpeg)
+![regular](https://cs361-static.now.sh/IMG_0385.jpeg)
 
-Errors are displayed in red near instructions.
+Error: Errors are displayed in red near instructions.
 
-![end](https://cs361-static.now.sh/IMG_0386.jpeg)
+![error](https://cs361-static.now.sh/IMG_0386.jpeg)
 
 - Learnability: Text instructions and a key help new users
 - Efficiency: All actions only take a single click
