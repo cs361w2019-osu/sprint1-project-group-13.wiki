@@ -34,8 +34,8 @@
 > As a player, I want to sink a ship by hitting a special square so that gameplay is more varied.
 
 - For minesweepers ■□, the ship is sunk immediately.
-- For the other ships □■□ & □□■□, the first attack appears as a miss.
-- For the other ships □■□ & □□■□, the ship is sunk after two hits.
+- For the other ships □■□ and □□■□, the first attack appears as a miss.
+- For the other ships □■□ and □□■□, the ship is sunk after two hits.
 
 ## Sonar Pulse
 
