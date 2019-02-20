@@ -1,1 +1,3 @@
-Welcome to the sprint1-project-group-13 wiki!
+- sprint 1 (working)
+- sprint 2 (interface)
+- sprint 3 (features)
