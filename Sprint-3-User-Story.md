@@ -5,7 +5,7 @@
 - For minesweepers ■□, the ship is sunk immediately.
 - For the other ships □■□ and □□■□, the first attack appears as a miss.
 - For the other ships □■□ and □□■□, the ship is sunk after two hits.
-- For vertical ships, the special square is in the same place.
+- For vertical ships, the special square is similarly the 1st, 2nd, or 3rd square down.
 
 ## Sonar Pulse
 
