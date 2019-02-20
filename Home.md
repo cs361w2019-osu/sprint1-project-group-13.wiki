@@ -1,3 +1,3 @@
 - sprint 1 (working)
 - sprint 2 (interface)
-- sprint 3 (features)
+- sprint 3 (refactor)
