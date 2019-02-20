@@ -39,9 +39,14 @@
 
 ## Sonar Pulse
 
-> As a player, I want to reveal enemy ships so that gameplay is more varied.
+> As a player, I want to reveal regions of the enemy board so that gameplay is more varied.
 
-- Squares surrounding the target are revealed, like the diagram below.
+> As a player, I want to toggle between sonar and attack modes so that I can use sonar pulse whenever it is allowed.
+
+> As a player, I want to see an indicator of whether I am placing sonar pulse or attack so that accidents are less likely.
+
+- Press keyboard S to enter or exit sonar mode and exit once sonar is placed.
+- Squares surrounding the clicked target are revealed, like the diagram below.
 - If a square is part of a ship, it is shown as occupied.
 - If a square is free, it is shown as empty.
 - No other information is revealed.
