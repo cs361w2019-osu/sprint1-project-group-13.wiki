@@ -1,6 +1,6 @@
 ## Classes (pre-sprint-4)
 
-> Rob Mac working on this ASAP.
+![](https://cs361-static.now.sh/models.png)
 
 ## Classes
 
