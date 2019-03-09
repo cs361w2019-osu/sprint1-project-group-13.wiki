@@ -6,7 +6,7 @@
 - The furthest tile to the right is the captain's quarters
 - The captain's quarters is armored, so two hits must be allowed
 - Same captain's quarters sink rules apply here
-- When vertical, the image below would be rotated clockwise 90 degrees **OR** flipped over y=x
+- When vertical, the image below would be flipped over y=x to that the offshoot goes left
 - Opponent will also place submarine
 
 > As a player, I want to sometimes place my submarine submerged to that I can win more easily.
