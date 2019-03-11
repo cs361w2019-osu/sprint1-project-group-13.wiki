@@ -12,3 +12,4 @@
 
 
 ## Typical Sequence
+![image](https://user-images.githubusercontent.com/43731021/54105495-6fb51200-4390-11e9-96a1-2016f66258e7.png)
