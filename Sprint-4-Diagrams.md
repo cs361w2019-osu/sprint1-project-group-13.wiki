@@ -3,7 +3,8 @@
 ![](https://cs361-static.now.sh/models.png)
 
 ## Classes
-![AfterS4Diagram](https://user-images.githubusercontent.com/32425113/54104068-d4ba3900-438b-11e9-9c02-2b1a56754651.PNG)
+![S4classes](https://user-images.githubusercontent.com/32425113/54104772-35e30c00-438e-11e9-9b17-7581aabc0d0e.png)
+
 
 ## Possible States
 
